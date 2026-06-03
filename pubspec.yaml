@@ -1,0 +1,35 @@
+name: racik 
+description: Racik.In - Paket masakan mentah untuk perantau
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  geolocator: ^10.1.0
+  geocoding: ^3.0.0
+  http: ^1.2.0
+  url_launcher: ^6.2.5
+  universal_html: ^2.2.4
+  webview_flutter: ^4.4.2
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets: 
+    - assets/banner.png 
+    - assets/bondowoso.png

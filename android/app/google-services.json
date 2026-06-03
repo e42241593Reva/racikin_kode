@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1086336359107",
+    "project_id": "racikin-995fe",
+    "storage_bucket": "racikin-995fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1086336359107:android:716080f69c7e5322212076",
+        "android_client_info": {
+          "package_name": "com.example.racik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDIfOZSSZrin49Iv2aPMyIZ5kam_a2CJ4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
